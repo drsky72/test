@@ -7,14 +7,17 @@ age=int(input("What is your age"))
 
 print("Next year, you will be " +str(age + 1) +" years old")
 
-a=input("How mutch cost the salad?")
-b=input("How mutch cost the steak?")
+a=int(input("How mutch cost the salad?"))
+b=int(input("How mutch cost the steak?"))
 
-print("It cost together: ")
-print(int(a)+int(b))
-print("Difference is: ")
-print(int(a)-int(b))
-print("Product is: ")
-print(int(a)*int(b))
-print("Quotient is: ")
-print(int(b)/int(a))
+print("It cost together: " +str(a + b) + " euro")
+
+print("Difference is: " + str(a-b) + " euro")
+
+print("Product is: " + str(a*b) + " euro")
+
+print("Quotient is: " + str(b/a) + " euro")
+
+
+name=input("What is your name")
+print (f"Hello, " {name})
