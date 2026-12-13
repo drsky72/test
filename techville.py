@@ -22,13 +22,14 @@ def techville_city_center( destination, follow_roundabout):
             move_forward()
             turn("left")
             print("You arrived at the Library!")
+            stop_engine()
         elif destination=="tech park":
             start_engine()
             move_forward()   
             turn("right")
             print("You arrived at the Tech park!")
             stop_engine()
-        if destination=="hospital":
+        elif destination=="hospital":
             start_engine()
             move_forward()
             roundabout()
